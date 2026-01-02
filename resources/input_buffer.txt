@@ -1,0 +1,481 @@
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}
+
+import java.io.*;
+
+public class SingleThreadFileCopy {
+
+    public static void copyFile(String source, String destination) throws IOException {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(destination)) {
+ 
+            byte[] buffer = new byte[8 * 1024]; // 8 KB buffer
+            int bytesRead;
+
+            while ((bytesRead = in.read(buffer)) != -1) {
+                out.write(buffer, 0, bytesRead);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws IOException {
+        copyFile("source.txt", "destination.txt");
+        System.out.println("File copied successfully");
+    }
+}

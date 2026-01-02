@@ -1,0 +1,18 @@
+# Java
+*.class
+*.log
+
+# Build folders
+target/
+out/
+bin/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Metadata files
+*.meta
